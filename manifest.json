@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Pay Expiry Tracker",
+  "version": "1.4",
+  "description": "Shows estimated expiry dates for credits in your Amazon Pay balance history (amazon.in).",
+  "content_scripts": [
+    {
+      "matches": ["https://*.amazon.in/*"],
+      "all_frames": true,
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
